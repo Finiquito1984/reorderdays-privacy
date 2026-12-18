@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReorderDays privacy and support</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div>
+        <p class="kicker">ReorderDays</p>
+        <h1>Privacy and support</h1>
+      </div>
+    </div>
+    <nav>
+      <a href="#local">On this device</a>
+      <a href="#sent">What can leave</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <p class="lead">ReorderDays calculates days of stock, reorder dates, and aged-inventory alerts from inventory and sales reports you already downloaded. The calculation stays in your browser.</p>
+
+    <section id="local">
+      <h2>What stays on this device</h2>
+      <p>CSV and TSV files, the SKU catalog, planning defaults, the language you pick, and any supplier profiles are stored with the extension’s local storage. They are not uploaded to a ReorderDays server. There is no ReorderDays account, and the extension does not read your marketplace login.</p>
+      <p>The <strong>Delete all data</strong> control removes the catalog, supplier profiles, and planning defaults from that browser. The language choice remains. A subscription record kept by the payment service is separate from that local catalog.</p>
+    </section>
+
+    <section id="sent">
+      <h2>What leaves only after you act</h2>
+      <ul>
+        <li><strong>Support form.</strong> If you send a message from the welcome page or from the form on this page, the name, the address you type, and the message are posted to <code>https://api.web3forms.com/submit</code> so a reply can be sent to that address. Nothing is sent until you press the button.</li>
+        <li><strong>Subscription.</strong> Choosing upgrade, opening the payment page, or refreshing the subscription contacts <code>https://extensionpay.com</code> with the extension id <code>reorderdays</code>. If that service cannot be reached, ReorderDays stays on the free plan and the local math keeps working.</li>
+      </ul>
+      <p>The extension’s host access is limited to those two sites. It has no permission to read marketplace sites, tabs, or browsing history.</p>
+    </section>
+
+    <section>
+      <h2>Free and Pro</h2>
+      <p>The free plan analyzes up to 20 SKUs on the device, including the three velocity windows, reorder dates, aged-inventory alerts, the fictional demo catalog, and a CSV preview. Pro is a recurring subscription at $4.99 USD per month. It removes that cap, keeps every marketplace on one desk past 20 SKUs, saves supplier profiles, and downloads the reorder plan, the supplier purchase order, and the Excel workbook.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>ReorderDays is a tool for people who replenish stock. It is not directed at children, and it does not ask for a child’s information.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>This page describes version 0.1.0. If the handling of a report or a form changes, this page will be updated at the same address.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Send a note about the extension. The reply goes to the address you enter. Inventory files are not attached and are not requested.</p>
+      <form id="contact-form">
+        <label>Name <input name="name" type="text" autocomplete="name" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <button type="submit">Send message</button>
+        <p id="contact-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Calculated on your device. Version 0.1.0.</p>
+  </footer>
+  <script src="contact.js"></script>
+</body>
+</html>
